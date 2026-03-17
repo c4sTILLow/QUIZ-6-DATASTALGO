@@ -1,0 +1,25 @@
+.subscription-screen,
+.subscription-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.subscription-card {
+  border: 1px solid #eaecf0;
+  border-radius: 14px;
+  background: #fff;
+  padding: 1.2rem;
+}
+
+.subscription-options {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.subscription-option {
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+  padding: 0.8rem;
+}

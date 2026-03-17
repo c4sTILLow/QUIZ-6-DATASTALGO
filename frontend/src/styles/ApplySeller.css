@@ -1,0 +1,33 @@
+.apply-seller,
+.apply-seller-screen {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.apply-seller-card {
+  background: #fff;
+  border: 1px solid #eaecf0;
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: 0 8px 22px rgba(16, 24, 40, 0.06);
+}
+
+.apply-seller-form {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.apply-seller-form input,
+.apply-seller-form select,
+.apply-seller-form textarea {
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+}
+
+.apply-seller-actions {
+  display: flex;
+  justify-content: flex-end;
+}

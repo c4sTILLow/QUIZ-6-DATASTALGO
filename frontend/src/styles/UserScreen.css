@@ -1,0 +1,25 @@
+.user-screen,
+.user-list-screen {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2.5rem;
+}
+
+.user-table-wrapper {
+  border: 1px solid #eaecf0;
+  border-radius: 12px;
+  overflow-x: auto;
+  background: #fff;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.user-table th,
+.user-table td {
+  text-align: left;
+  padding: 0.75rem;
+  border-bottom: 1px solid #f2f4f7;
+}
